@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Experiment outputs and generated reports
+experiments_output/
+analysis_report*/
+analysis_deep*/
+smoke_output/
+*_output/
+global_sweep_report_*.csv
+smoke_sweep.csv
+paired_model_comparison.csv
+
+# Local logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Thesis sources/build artifacts are kept outside the experiment-code repo
+thesis-template-main/

@@ -1,0 +1,51 @@
+{
+    "experiment": {
+        "output_dir": "experiments_output",
+        "name_prefix": "run",
+        "save_plots": true
+    },
+    "random_seed": 999,
+    "task": {
+        "name": "narma10",
+        "train_length": 1100,
+        "test_length": 2000,
+        "transient": 200
+    },
+    "model": {
+        "neurons": 500,
+        "baseline_esn": false,
+        "topology": {
+            "dim": 3,
+            "m_links": 16,
+            "geometry": "euclidean",
+            "curvature": -1.0,
+            "alpha_base": 0.4,
+            "beta": 2.0,
+            "rho_target": 0.95,
+            "sigma_init": 0.1,
+            "inhibitory_fraction": 0.2
+        },
+        "plasticity": {
+            "mode": "calcium",
+            "reg_type": "C",
+            "hierarchy_penalty": 0.01,
+            "weight_clip": 5.0
+        },
+        "baseline": {
+            "spectral_radius": 0.95,
+            "sparsity": 0.1,
+            "leak_rate": 0.4
+        }
+    },
+    "optimizer": {
+        "enabled": true,
+        "train_neurons": 200,
+        "generations": 30,
+        "population_size": 6,
+        "sigma": 0.5,
+        "mu_penalty": 0.1
+    },
+    "readout": {
+        "ridge_alpha": 0.001
+    }
+}
